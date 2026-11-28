@@ -1,0 +1,8 @@
+{
+  "name": "Med-RAG Uzman AI",
+  "short_name": "Med-RAG",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#050914",
+  "theme_color": "#050914"
+}
